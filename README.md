@@ -559,6 +559,58 @@
 
 - [962.最大宽度坡](https://github.com/stronglxp/learnNote/blob/main/leetcode/%E5%8D%95%E8%B0%83%E6%A0%88/962.%E6%9C%80%E5%A4%A7%E5%AE%BD%E5%BA%A6%E5%9D%A1.md)
 
+#### 十二、AI
+
+##### 1、[langchain1.2-tutorial](https://github.com/stronglxp/learnNote/tree/main/AI/LangChain/langchain1.2-tutorial)
+
+###### 1.1 环境准备
+
+- [1.1.1 环境安装](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/1-%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87/1-%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85.ipynb)
+
+###### 1.2 结构化输出
+
+- [1.2.1 Pydantic的使用](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/2-%E7%BB%93%E6%9E%84%E5%8C%96%E8%BE%93%E5%87%BA/1-Pydantic%E7%9A%84%E4%BD%BF%E7%94%A8.ipynb)
+- [1.2.2 TypedDict使用](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/2-%E7%BB%93%E6%9E%84%E5%8C%96%E8%BE%93%E5%87%BA/2-TypedDict%E4%BD%BF%E7%94%A8.ipynb)
+
+###### 1.3 Agents
+
+- [1.3.1 Agent的基本使用](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/3-Agents/1-Agent%E7%9A%84%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8.ipynb)
+- [1.3.2 Agent的高级用法](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/3-Agents/2-Agent%E7%9A%84%E9%AB%98%E7%BA%A7%E7%94%A8%E6%B3%95.ipynb)
+- [1.3.3 结构化输出](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/3-Agents/3-%E7%BB%93%E6%9E%84%E5%8C%96%E8%BE%93%E5%87%BA.ipynb)
+- [1.3.4 ToolStrategy使用](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/3-Agents/4-ToolStrategy%E4%BD%BF%E7%94%A8.ipynb)
+- [1.3.5 流式输出](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/3-Agents/5-%E6%B5%81%E5%BC%8F%E8%BE%93%E5%87%BA.ipynb)
+- [1.3.6 多功能智能助手](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/3-Agents/6-%E5%A4%9A%E5%8A%9F%E8%83%BD%E6%99%BA%E8%83%BD%E5%8A%A9%E6%89%8B.ipynb)
+
+###### 1.4 中间件Middleware
+
+- [1.4.1 中间件概述](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/4-%E4%B8%AD%E9%97%B4%E4%BB%B6Middleware/1-%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%A6%82%E8%BF%B0.ipynb)
+- [1.4.2 常用内置中间件使用](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/4-%E4%B8%AD%E9%97%B4%E4%BB%B6Middleware/2-%E5%B8%B8%E7%94%A8%E5%86%85%E7%BD%AE%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%BD%BF%E7%94%A8.ipynb)
+- [1.4.3 其他内置中间件](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/4-%E4%B8%AD%E9%97%B4%E4%BB%B6Middleware/3-%E5%85%B6%E4%BB%96%E5%86%85%E7%BD%AE%E4%B8%AD%E9%97%B4%E4%BB%B6.ipynb)
+- [1.4.4 自定义中间件](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/4-%E4%B8%AD%E9%97%B4%E4%BB%B6Middleware/4-%E8%87%AA%E5%AE%9A%E4%B9%89%E4%B8%AD%E9%97%B4%E4%BB%B6.ipynb)
+- [1.4.5 hook函数执行顺序](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/4-%E4%B8%AD%E9%97%B4%E4%BB%B6Middleware/5-hook%E5%87%BD%E6%95%B0%E6%89%A7%E8%A1%8C%E9%A1%BA%E5%BA%8F.ipynb)
+
+###### 1.5 上下文与记忆
+
+- [1.5.1 概述](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/5-%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E8%AE%B0%E5%BF%86/1-%E6%A6%82%E8%BF%B0.ipynb)
+- [1.5.2 短期记忆](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/5-%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E8%AE%B0%E5%BF%86/2-%E7%9F%AD%E6%9C%9F%E8%AE%B0%E5%BF%86.ipynb)
+- [1.5.3 记忆治理策略(上下文管理)](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/5-%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E8%AE%B0%E5%BF%86/3-%E8%AE%B0%E5%BF%86%E6%B2%BB%E7%90%86%E7%AD%96%E7%95%A5%28%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86%29.ipynb)
+- [1.5.4 长期记忆-基础概念及API](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/5-%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E8%AE%B0%E5%BF%86/4-%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86-%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5%E5%8F%8AAPI.ipynb)
+- [1.5.5 在Agent中使用长期记忆](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/5-%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E8%AE%B0%E5%BF%86/5-%E5%9C%A8Agent%E4%B8%AD%E4%BD%BF%E7%94%A8%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86.ipynb)
+- [1.5.6 总结](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/5-%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E8%AE%B0%E5%BF%86/6-%E6%80%BB%E7%BB%93.ipynb)
+
+###### 1.6 RAG
+
+- [1.6.1 Retrieval模块的设计意义](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/6-RAG/1-Retrieval%E6%A8%A1%E5%9D%97%E7%9A%84%E8%AE%BE%E8%AE%A1%E6%84%8F%E4%B9%89.ipynb)
+- [1.6.2 文档加载器](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/6-RAG/2-%E6%96%87%E6%A1%A3%E5%8A%A0%E8%BD%BD%E5%99%A8.ipynb)
+- [1.6.3 文档切分器](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/6-RAG/3-%E6%96%87%E6%A1%A3%E5%88%87%E5%88%86%E5%99%A8.ipynb)
+- [1.6.4 文档嵌入模型](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/6-RAG/4-%E6%96%87%E6%A1%A3%E5%B5%8C%E5%85%A5%E6%A8%A1%E5%9E%8B.ipynb)
+- [1.6.5 向量存储](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/6-RAG/5-%E5%90%91%E9%87%8F%E5%AD%98%E5%82%A8.ipynb)
+- [1.6.6 Milvus官方文档问答](https://github.com/stronglxp/learnNote/blob/main/AI/LangChain/langchain1.2-tutorial/6-RAG/6-Milvus%E5%AE%98%E6%96%B9%E6%96%87%E6%A1%A3%E9%97%AE%E7%AD%94.ipynb)
+
+##### 2、[Spring AI](https://github.com/stronglxp/learnNote/tree/main/AI/SpringAI%E5%AD%A6%E4%B9%A0)
+
+- [SpringAI课程](https://github.com/stronglxp/learnNote/blob/main/AI/SpringAI%E5%AD%A6%E4%B9%A0/SpringAI%E8%AF%BE%E7%A8%8B.md)
+
 ...... 陆续更新中
 
 #### 个人微信公众号【秃头哥编程】，关注我不秃头！
